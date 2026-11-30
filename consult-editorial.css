@@ -1,0 +1,98 @@
+.consult-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:clamp(22px,4.2vw,66px);padding-block:clamp(16px,3.3vw,48px) clamp(32px,5vw,70px)}
+.consult-intro-copy h1{margin:12px 0 15px;font:780 clamp(42px,5.15vw,76px)/1.12 var(--display);letter-spacing:-.025em}
+.consult-intro-copy h1 span{color:#aa542f}
+.consult-intro-copy>p:not(.label){max-width:29em;color:var(--body);font-size:clamp(14px,1.39vw,17px);line-height:1.85}
+.consult-intro .brand-actions{gap:8px 18px}
+.consult-intro-art{position:relative;isolation:isolate;min-width:0;aspect-ratio:1.29;background:#eee6d5;border:1px solid #b5a993;overflow:hidden}
+.consult-intro-art::after{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(0deg,transparent 0 3px,#8f7c530a 4px 4.5px);pointer-events:none}
+.consult-intro-art>img{position:absolute;inset:auto 9% 1%;width:82%;height:87%;object-fit:contain;object-position:50% 100%}
+.consult-art-kicker,.consult-art-folio,.consult-advisors-art figcaption{position:absolute;font:750 10px/1.35 var(--latin);letter-spacing:.15em;color:#416358}
+.consult-art-kicker{top:5%;left:5%;display:flex;align-items:center;gap:8px}
+.consult-art-kicker i{width:5px;height:5px;border-radius:50%;background:#a45435}
+.consult-art-folio{bottom:4%;right:5%}
+.consult-thoughts{position:absolute;inset:0;margin:0;padding:0;list-style:none}
+.consult-thoughts li{position:absolute;padding:clamp(8px,1.4vw,17px) clamp(9px,1.5vw,19px);background:#f9f1e2;color:#24483d;border:1px solid #8d977d;font-weight:750;font-size:clamp(12px,1.34vw,17px);line-height:1.38;text-align:center;box-shadow:1px 2px 0 #9c886625;animation:consult-thought-in .9s cubic-bezier(.18,.72,.33,1) both;animation-delay:var(--thought-delay)}
+.consult-thoughts li::before,.consult-thoughts li::after{position:absolute;content:"";border:1px solid #8d977d;border-radius:50%;background:#f9f1e2}
+.consult-thoughts li::before{width:8px;height:8px;bottom:-10px;right:14px}
+.consult-thoughts li::after{width:4px;height:4px;bottom:-17px;right:8px}
+.consult-thoughts li:nth-child(1){--thought-delay:.14s;top:23%;left:6%;border-radius:54% 45% 49% 47% / 52% 52% 49% 46%;transform:rotate(-5deg)}
+.consult-thoughts li:nth-child(2){--thought-delay:1.29s;top:13%;right:7%;border-radius:47% 52% 48% 55% / 51% 50% 55% 48%;transform:rotate(4deg)}
+.consult-thoughts li:nth-child(3){--thought-delay:2.44s;top:42%;right:3%;border-radius:53% 48% 44% 51% / 50% 53% 50% 47%;transform:rotate(2deg)}
+.consult-thoughts li:nth-child(n+2)::before{right:auto;left:15px}
+.consult-thoughts li:nth-child(n+2)::after{right:auto;left:9px}
+@keyframes consult-thought-in{from{opacity:0;translate:0 9px;scale:.96}to{opacity:1;translate:0 0;scale:1}}
+.consult-advisors{background:#e8eee4}
+.consult-advisors .section-space{padding-block:clamp(33px,5vw,75px)}
+.consult-advisors-body{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,5vw,70px);align-items:center}
+.consult-advisors-art{position:relative;margin:0;min-width:0;background:#f2eedf;border:1px solid #aab7a6;padding:4% 4% 7%}
+.consult-advisors-art img{width:100%;height:auto;display:block}
+.consult-advisors-art figcaption{right:5%;bottom:5%}
+.consult-advisor-paths{display:grid;gap:clamp(14px,2.4vw,25px)}
+.consult-advisor-paths article{border-top:1px solid #9aae9a;padding-top:10px}
+.consult-advisor-paths h3{font-size:clamp(21px,2.8vw,35px);margin:4px 0 5px;line-height:1.26}
+.consult-advisor-paths article>p:not(.label){color:var(--body);font-size:14px;margin:0}
+.consult-advisor-paths .arrow-link{margin-top:7px}
+.consult-step-glyph{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--deep);font:750 19px/1 var(--latin)}
+.consult-mini-icon{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.consult-process .consult-mini-icon{color:#a25234}
+@media(max-width:710px){
+  .consult-intro{grid-template-columns:1fr;gap:18px;padding-block:12px 33px}
+  .consult-intro-copy h1{font-size:clamp(36px,8.4vw,52px);margin-block:8px 10px}
+  .consult-intro-copy>p:not(.label){line-height:1.65}
+  .consult-intro .brand-actions{margin-top:9px}
+  .consult-intro-art{aspect-ratio:1.37}
+  .consult-advisors-body{grid-template-columns:1fr}
+  .consult-advisors-art{max-width:460px}
+}
+@media(max-width:390px){.consult-thoughts li{font-size:11px}.consult-art-folio{font-size:8px}.consult-art-kicker{font-size:9px}}
+
+@media(prefers-reduced-motion:no-preference){
+  .page-iris ~ main .consult-thoughts li{animation-delay:calc(2.14s + var(--thought-delay))}
+}
+
+/* Two people, four conversation beats. Static view shows the agreed proposal. */
+.consult-dialogue-svg{width:100%;height:auto;display:block}
+.consult-dialogue-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.consult-dialogue-replay{position:absolute;bottom:4%;left:5%;padding:3px 0;border:0;background:transparent;color:#31594c;font:700 11px/1.35 var(--font);cursor:pointer}
+.consult-dialogue-replay:hover{text-decoration:underline;text-underline-offset:3px}
+.consult-dialogue-replay[hidden]{display:none}
+.dialogue-beat{transform-box:fill-box;transform-origin:center}
+.dialogue-question,.dialogue-listen{opacity:0}
+.dialogue-client-head{transform-box:fill-box;transform-origin:50% 93%}
+@media(prefers-reduced-motion:no-preference){
+  [data-consult-dialogue][data-ready] .dialogue-beat{opacity:0}
+  [data-consult-dialogue].is-playing .dialogue-question{animation:consult-talk-left 6.4s ease-in-out both}
+  [data-consult-dialogue].is-playing .dialogue-listen{animation:consult-talk-right 6.4s ease-in-out both}
+  [data-consult-dialogue].is-playing .dialogue-idea{animation:consult-lightbulb 6.4s ease both}
+  [data-consult-dialogue].is-playing .dialogue-proposal{animation:consult-offer 6.4s ease both}
+  [data-consult-dialogue].is-playing .dialogue-click{animation:consult-recognize 6.4s ease both}
+  [data-consult-dialogue].is-playing .dialogue-client-head{animation:consult-nod 6.4s ease-in-out both}
+}
+@keyframes consult-talk-left{0%,3%{opacity:0;transform:translateY(5px)}10%,24%{opacity:1;transform:translateY(0)}31%,100%{opacity:0;transform:translateY(-2px)}}
+@keyframes consult-talk-right{0%,30%{opacity:0;transform:translateY(5px)}37%,45%{opacity:1;transform:translateY(0)}51%,100%{opacity:0;transform:translateY(-2px)}}
+@keyframes consult-lightbulb{0%,48%{opacity:0;transform:scale(.6)}56%{opacity:1;transform:scale(1.13)}62%,100%{opacity:1;transform:scale(1)}}
+@keyframes consult-offer{0%,57%{opacity:0;transform:translate(6px,3px)}67%,100%{opacity:1;transform:translate(0,0)}}
+@keyframes consult-recognize{0%,74%{opacity:0;transform:scale(.5)}81%{opacity:1;transform:scale(1.16)}87%,100%{opacity:1;transform:scale(1)}}
+@keyframes consult-nod{0%,76%,86%,100%{transform:rotate(0)}81%{transform:rotate(7deg)}}
+
+/* One small gesture per scene, with the card layout and artwork held steady. */
+.labor-motion-art{display:block}
+@media(prefers-reduced-motion:no-preference){
+  .consult-topic{--labor-delay:0s}
+  .consult-topic:nth-child(2){--labor-delay:.09s}
+  .consult-topic:nth-child(3){--labor-delay:.18s}
+  .consult-topic:nth-child(4){--labor-delay:.27s}
+  .labor-motion-art :is(.labor-nod,.labor-arm,.labor-clock-hand,.labor-chat-mark){transform-box:view-box;transform-origin:var(--labor-pivot)}
+  .consult-topic.is-gesturing .labor-nod-left{animation:labor-listen 1.55s ease-in-out var(--labor-delay) both}
+  .consult-topic.is-gesturing .labor-nod-right{animation:labor-listen-right 1.55s ease-in-out calc(var(--labor-delay) + .10s) both}
+  .consult-topic.is-gesturing .labor-arm-review{animation:labor-review 1.45s ease-in-out var(--labor-delay) both}
+  .consult-topic.is-gesturing .labor-arm-explain{animation:labor-explain 1.55s ease-in-out var(--labor-delay) both}
+  .consult-topic.is-gesturing .labor-clock-hand{animation:labor-clock 1.45s ease-in-out var(--labor-delay) both}
+  .consult-topic.is-gesturing .labor-chat-mark{animation:labor-chat 1.48s ease-in-out var(--labor-delay) both}
+}
+@keyframes labor-listen{0%,12%,80%,100%{transform:rotate(0)}43%{transform:rotate(7deg)}}
+@keyframes labor-listen-right{0%,18%,94%,100%{transform:rotate(0)}60%{transform:rotate(-7deg)}}
+@keyframes labor-review{0%,10%,100%{transform:rotate(0)}48%{transform:rotate(-6deg)}}
+@keyframes labor-explain{0%,15%,100%{transform:rotate(0)}54%{transform:rotate(-11deg)}}
+@keyframes labor-clock{0%,12%,100%{transform:rotate(0)}55%{transform:rotate(16deg)}}
+@keyframes labor-chat{0%,12%,100%{transform:translateY(0)}51%{transform:translateY(-3px)}}

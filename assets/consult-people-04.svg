@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" class="consult-topic-illustration labor-motion-art" aria-hidden="true" focusable="false"><path d="M24 101c3-32 17-59 38-70 26-13 64-12 81 4 13 13 21 36 21 66Z" fill="#dce7db"/><g stroke="#23463b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M33 102c1-20 4-37 15-44 8-5 19-5 26 0 12 8 15 26 16 44Z" fill="#74998a"/>
+<path d="m51 59 2-15 18-3 1 18c-5 6-16 6-21 0Z" fill="#edba91"/>
+<g class="labor-nod labor-nod-left" style="--labor-pivot:60px 54px"><path d="M48 39c-1-11 7-19 18-18 12 1 17 10 15 21l3 5-6 1c-2 8-7 11-13 10-12-1-17-8-17-19Z" fill="#edba91"/>
+<path d="M51 52c-6-4-9-10-8-18 1-10 8-16 16-17 12-3 22 4 23 12-7 1-11-1-16-5-3 8-8 11-15 12 3 5 0 7-2 6 0 4 1 6 2 10Z" fill="#23463b"/>
+<path d="M75 39h.25m0 12h-3" fill="none"/></g><path d="M104 102c0-19 5-34 17-41 9-5 18-4 27 2 10 7 15 23 16 39Z" fill="#bd7756"/>
+<path d="m133 62 1-15-18-4-1 19c5 7 13 7 18 0Z" fill="#f0c39f"/>
+<g class="labor-nod labor-nod-right" style="--labor-pivot:122px 58px"><path d="M137 43c2-12-5-20-15-19-12 1-18 10-18 20l-3 5 6 1c1 8 6 12 13 11 9-1 14-8 17-18Z" fill="#f0c39f"/>
+<path d="M132 55c7-3 11-11 10-19-1-11-9-18-17-18-10-1-18 3-21 12 8 3 16 1 21-3 2 7 4 9 9 12-4 0-4 4-2 6 1 1 1 5 0 10Z" fill="#23463b"/>
+<path d="M110 42h.25m.5 11h3.5" fill="none"/></g><path d="M75 88c5-5 12-5 15-1l4 7-7 3-18-1m52-11c-7-4-11-3-17 1l-8 8 7 3 19-1" fill="#edba91"/>
+<path d="m75 96 9-10 16 4 5 8z" fill="#f7edda"/>
+<g class="labor-chat-mark" style="--labor-pivot:94px 34px"><path d="M82 20c8-9 23-8 29 0 5 7-1 16-11 16l-9 7v-7c-10 0-16-8-9-16Z" fill="#f4d2af"/><path d="M88 25h16m-13 5h9" fill="none" stroke="#935137"/></g><path d="M21 102h138" fill="none" opacity=".72"/></g></svg>

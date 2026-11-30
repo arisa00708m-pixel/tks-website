@@ -1,5 +1,5 @@
+const tksMainScriptUrl = document.currentScript.src;
 (() => {
-  const assetScriptUrl = document.currentScript.src;
   const menu = document.querySelector('.menu');
   const nav = document.getElementById('nav');
   function setMenu(open) {
@@ -52,7 +52,7 @@
         const a = document.createElement('a');
         a.href = href;
         const image = document.createElement('img');
-        image.src = new URL('assets/' + photo, assetScriptUrl).href;
+        image.src = new URL('assets/' + photo, tksMainScriptUrl).href;
         image.alt = '';
         image.loading = 'lazy';
         image.width = 500;

@@ -8,7 +8,10 @@
   const status = el('status');
   const copyStatus = el('copy-status');
   let copyBody = '';
-  const topics = ['人事制度・評価・賃金', '労務管理・業務運営', 'その他の人事・労務相談'];
+  const topicSelect = el('topic');
+  const topics = new Map(Array.from(topicSelect.options).filter(option => option.value).map(option => [option.value, option.text.trim()]));
+  const requestedTopic = new URLSearchParams(location.search).get('topic');
+  if (topics.has(requestedTopic)) topicSelect.value = requestedTopic;
 
   form.addEventListener('submit', event => {
     event.preventDefault();
@@ -16,14 +19,14 @@
     const field = name => String(values.get(name) ?? '').trim();
     const name = field('name');
     const email = field('email');
-    const topic = field('topic');
+    const topic = topics.get(field('topic'));
     const message = field('message').replace(/\r\n|\r|\n/g, '\r\n');
-    if (!name || !email || !topics.includes(topic) || !message) {
+    if (!name || !email || !topic || !message) {
       status.textContent = '必須項目をご確認ください。';
       return;
     }
     const recipient = form.dataset.recipient;
-    const subject = '【TKS｜人事・労務のご相談】' + topic;
+    const subject = '【TK CONSULTING｜事業のご相談】' + topic;
     const body = [
       '株式会社ティーケーシステムズ ご担当者様',
       '',

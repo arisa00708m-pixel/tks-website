@@ -1,5 +1,5 @@
+const tksMotionScriptUrl = document.currentScript.src;
 (() => {
-  const assetScriptUrl = document.currentScript.src;
   if (new URLSearchParams(location.search).get('motion') !== 'studio') return;
   const hero = document.querySelector('[data-hero]');
   const business = document.getElementById('business');
@@ -36,7 +36,7 @@
     const frame = create('div', 'studio-card-photo');
     frame.setAttribute('aria-hidden','true');
     const image = create('img', 'studio-card-image');
-    image.src = new URL('assets/' + file + '.webp', assetScriptUrl).href;
+    image.src = new URL('assets/' + file + '.webp', tksMotionScriptUrl).href;
     image.alt = '';
     image.loading = 'lazy';
     image.decoding = 'async';
