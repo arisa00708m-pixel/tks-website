@@ -1,6 +1,6 @@
 .consult-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:clamp(22px,4.2vw,66px);padding-block:clamp(16px,3.3vw,48px) clamp(32px,5vw,70px)}
-.consult-intro-copy h1{margin:12px 0 15px;font:780 clamp(42px,5.15vw,76px)/1.12 var(--display);letter-spacing:-.025em}
-.consult-intro-copy h1 span{color:#aa542f}
+.consult-intro-copy h1{margin:12px 0 16px;font-size:clamp(34px,4.05vw,60px);font-weight:700;line-height:1.24;letter-spacing:-.018em}
+.consult-intro-copy h1 span{color:inherit}
 .consult-intro-copy>p:not(.label){max-width:29em;color:var(--body);font-size:clamp(14px,1.39vw,17px);line-height:1.85}
 .consult-intro .brand-actions{gap:8px 18px}
 .consult-intro-art{position:relative;isolation:isolate;min-width:0;aspect-ratio:1.29;background:#eee6d5;border:1px solid #b5a993;overflow:hidden}
@@ -37,7 +37,7 @@
 .consult-process .consult-mini-icon{color:#a25234}
 @media(max-width:710px){
   .consult-intro{grid-template-columns:1fr;gap:18px;padding-block:12px 33px}
-  .consult-intro-copy h1{font-size:clamp(36px,8.4vw,52px);margin-block:8px 10px}
+  .consult-intro-copy h1{font-size:clamp(29px,7.2vw,43px);margin-block:8px 12px}
   .consult-intro-copy>p:not(.label){line-height:1.65}
   .consult-intro .brand-actions{margin-top:9px}
   .consult-intro-art{aspect-ratio:1.37}
@@ -96,3 +96,8 @@
 @keyframes labor-explain{0%,15%,100%{transform:rotate(0)}54%{transform:rotate(-11deg)}}
 @keyframes labor-clock{0%,12%,100%{transform:rotate(0)}55%{transform:rotate(16deg)}}
 @keyframes labor-chat{0%,12%,100%{transform:translateY(0)}51%{transform:translateY(-3px)}}
+
+/* First view only: smaller, confident Japanese headline; no global title changes. */
+.consult-intro-copy #sub-title{font-size:clamp(37px,4.65vw,68px);font-weight:700;line-height:1.19;letter-spacing:-.02em;overflow-wrap:normal;word-break:keep-all}
+.consult-intro-copy #sub-title span{color:inherit}
+@media(max-width:710px){.consult-intro-copy #sub-title{font-size:clamp(30px,7.5vw,45px);line-height:1.22}}

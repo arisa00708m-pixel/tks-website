@@ -1,0 +1,24 @@
+/* Local typography fix: explicitly grouped Japanese headings, no global heading overrides. */
+#consult-advisors-heading,
+#consult-process-heading {
+  max-width: none;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  overflow-wrap: normal;
+  word-break: normal;
+  text-wrap: nowrap;
+}
+#consult-advisors-heading {font-size: clamp(30px, 3.3vw, 49px);}
+#consult-process-heading {font-size: clamp(30px, 3.7vw, 54px);}
+#consult-advisors-heading .tks-heading-line,
+#consult-process-heading .tks-heading-line {
+  display: block;
+  white-space: nowrap;
+}
+@media (max-width: 690px) {
+  #consult-advisors-heading {font-size: clamp(27px, 7.5vw, 38px);}
+  #consult-process-heading {font-size: clamp(29px, 8vw, 40px);}
+}
+@media (max-width: 360px) {
+  #consult-advisors-heading {font-size: clamp(25px, 7.6vw, 28px);}
+}

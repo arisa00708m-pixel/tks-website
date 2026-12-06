@@ -1,0 +1,18 @@
+/* A restrained, one-time ripple for OUR BELIEF; isolated from every other section. */
+.belief-visual{position:relative;isolation:isolate;min-width:0;padding:26px 4px 25px 0}
+.belief-message{position:relative;z-index:1}
+.belief-ripple{pointer-events:none;position:absolute;z-index:0;left:62%;top:47%;width:clamp(160px,23vw,300px);aspect-ratio:1;transform:translate(-50%,-50%);opacity:0}
+.belief-ripple-ring,.belief-ripple-core{position:absolute;inset:0;border-radius:50%;display:block}
+.belief-ripple-ring{border:1px solid rgba(55,122,111,.29);box-shadow:0 0 0 1px rgba(255,255,255,.1) inset;transform:scale(.12);opacity:0}
+.belief-ripple-ring-b{border-color:rgba(187,117,82,.23)}
+.belief-ripple-ring-c{border-color:rgba(79,144,148,.24)}
+.belief-ripple-core{inset:47%;background:#c28666;box-shadow:0 0 14px rgba(194,134,102,.25);opacity:0;transform:scale(.3)}
+.belief-ripple.is-active{opacity:1}
+.belief-ripple.is-active .belief-ripple-core{animation:tks-belief-dot 1.9s ease-out .05s 1 both}
+.belief-ripple.is-active .belief-ripple-ring-a{animation:tks-belief-wave 3s cubic-bezier(.22,.61,.36,1) .18s 1 both}
+.belief-ripple.is-active .belief-ripple-ring-b{animation:tks-belief-wave 3s cubic-bezier(.22,.61,.36,1) .76s 1 both}
+.belief-ripple.is-active .belief-ripple-ring-c{animation:tks-belief-wave 3s cubic-bezier(.22,.61,.36,1) 1.34s 1 both}
+@keyframes tks-belief-wave{0%{transform:scale(.12);opacity:0}12%{opacity:.68}55%{opacity:.37}100%{transform:scale(1.48);opacity:0}}
+@keyframes tks-belief-dot{0%{opacity:0;transform:scale(.3)}20%{opacity:.75;transform:scale(1)}70%{opacity:.65}100%{opacity:0;transform:scale(.8)}}
+@media(max-width:690px){.belief-visual{padding:16px 0 22px}.belief-ripple{left:68%;top:50%;width:clamp(120px,48vw,210px)}}
+@media(prefers-reduced-motion:reduce){.belief-ripple{display:none!important}}
