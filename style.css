@@ -397,3 +397,10 @@ h3{font-family:var(--display);font-weight:700;line-height:1.32}
 .philosophy-business-card h3{font-size:clamp(15px,1.15vw,17px)}
 @media(max-width:950px){.philosophy-redesigned{align-items:start}.philosophy-detail{max-width:760px}}
 @media(max-width:560px){.philosophy-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.philosophy-flow li{font-size:12px;min-height:45px;padding:9px 5px}.philosophy-business-card{padding:15px;gap:12px}.philosophy-business-card p{font-size:13px;line-height:1.75}.philosophy-redesigned .philosophy-main .measure{font-size:14px;line-height:1.86}}
+
+/* Review-only: agency's C1-1 logo, exact colors and geometry from submitted PDF. */
+.logo:has(.logo-c1-image){display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;letter-spacing:normal;line-height:1}
+.logo img.logo-c1-image{display:block;width:clamp(164px,14vw,195px);height:auto;max-width:100%;object-fit:contain}
+.logo .logo-c1-jp{display:block;margin:0;font:700 9px/1.25 var(--font);letter-spacing:.03em;color:var(--deep)}
+@media(max-width:690px){.header .logo img.logo-c1-image,.footer .logo img.logo-c1-image{width:153px;height:auto}.logo .logo-c1-jp{font-size:8px;letter-spacing:.01em}}
+@media(max-width:360px){.header .logo img.logo-c1-image{width:142px;height:auto}}
